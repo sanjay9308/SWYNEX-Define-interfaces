@@ -1,0 +1,3 @@
+$ python src/sensor_interface.py tests/inputs/synthetic_boundary.csv output/t04.csv
+accepted=1 rejected=0 alarms=0
+exit=0

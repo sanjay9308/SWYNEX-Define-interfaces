@@ -1,0 +1,7 @@
+$ python src/sensor_interface.py tests/inputs/synthetic_empty.csv output/t02a.csv
+ERROR: input is empty
+exit=2
+$ python src/sensor_interface.py tests/inputs/synthetic_missing_value.csv output/t02b.csv
+REJECTED record 1 (SAMPLE-9001): missing value
+accepted=0 rejected=1 alarms=0
+exit=1

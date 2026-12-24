@@ -1,0 +1,5 @@
+$ python src/sensor_interface.py tests/inputs/synthetic_violation.csv output/t03.csv
+REJECTED record 1 (SAMPLE-9002): value outside 0..100 V
+REJECTED record 2 (SAMPLE-9003): unknown sensor
+accepted=0 rejected=2 alarms=0
+exit=1

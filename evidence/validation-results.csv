@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,accepted=24 rejected=0 alarms=13 | exit=0,accepted=24 rejected=0 alarms=13 | exit=0,PASS,evidence/T01.log
+T02,Missing or empty input,ERROR: input is empty | exit=2 ;; REJECTED record 1 (SAMPLE-9001): missing value | accepted=0 rejected=1 alarms=0 | exit=1,ERROR: input is empty | exit=2 ;; REJECTED record 1 (SAMPLE-9001): missing value | accepted=0 rejected=1 alarms=0 | exit=1,PASS,evidence/T02.log
+T03,Constraint violation,REJECTED record 1 (SAMPLE-9002): value outside 0..100 V | REJECTED record 2 (SAMPLE-9003): unknown sensor | accepted=0 rejected=2 alarms=0 | exit=1,REJECTED record 1 (SAMPLE-9002): value outside 0..100 V | REJECTED record 2 (SAMPLE-9003): unknown sensor | accepted=0 rejected=2 alarms=0 | exit=1,PASS,evidence/T03.log
+T04,Value equal to threshold,accepted=1 rejected=0 alarms=0 | exit=0,accepted=1 rejected=0 alarms=0 | exit=0,PASS,evidence/T04.log
+T05,JSON input,accepted=24 rejected=0 alarms=13 | exit=0,accepted=24 rejected=0 alarms=13 | exit=0,PASS,evidence/T05.log

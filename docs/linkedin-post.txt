@@ -1,0 +1,14 @@
+Task 1 of my Embedded Systems internship with @SWYNEX Technologies is done: Define Interfaces 🔧
+
+In a simulated sensor monitor project, I worked on:
+• An interface specification for virtual voltage, current and temperature sensors: fields, data types, units, ranges and error handling
+• A Python validator that adds units, flags values above their threshold and rejects invalid records instead of guessing
+• 5 validation cases, each with expected result, observed result and a log
+
+Result on 24 synthetic records: 24 accepted, 0 rejected, 13 alarms. All 5 cases passed ✅
+
+My takeaway: the data came without units, so I had to state them as assumptions. An interface is only clear when someone else knows what each number means.
+
+GitHub: <paste your repository link>
+
+#SwynexTechnologies #EmbeddedSystems #Internship #Python

@@ -1,0 +1,3 @@
+$ python src/sensor_interface.py data/practice-data.csv output/processed-data.csv
+accepted=24 rejected=0 alarms=13
+exit=0
